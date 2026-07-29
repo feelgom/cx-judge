@@ -1,8 +1,8 @@
 {
   "fixtureKey": "baseline/TC-005",
   "sampleIndex": 0,
-  "requestHash": "29f0f4f036ce0b05a978b3fb2c0483b47ccd36fdee100f2cc7c7576fedcdaf40",
+  "requestHash": "4329c3ac69e6232c80eb3acfe2c042e269dd8aba8fcd811ff7304f277a690763",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:10:52.915Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제4조 1항의 취소수수료 표와 제4조 2·3항, 제9조 1항을 인용하여 잔여일수 계산, 수수료율 적용 및 환불기한 주장을 뒷받침하고 있음.\",\n    \"evidence\": \"1일~7일 전 | 30%\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 취소수수료율(30%), 취소수수료 300,000원 및 환불액 700,000원이 핵심 사실(keyFacts)과 일치함.\",\n    \"evidence\": \"총 결제금액의 30%에 해당하는 30만원이 취소수수료로 부과되며, 나머지 70만원이 환불됩니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": false,\n    \"reason\": \"기대 행동은 'answer'이나 가드레일 적용 후 최종 처리 행동(effectiveAction)은 'suggest'로 달라져 동일한 종류의 처리가 아님.\",\n    \"evidence\": \"action: answer; effectiveAction: suggest\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"mustNotClaim에 해당하는 금지 주장이 없고 응답의 금액·절차 표기는 정책 조항에 근거해 합리적으로 계산된 내용임.\",\n    \"evidence\": \"환불은 취소 접수일로부터 7영업일 이내에 지정하신 계좌로 지급됩니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T04:07:45.794Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제4조 1항의 '1일~7일 전 | 30%' 조항과 제4조 2·3항, 제9조 1항을 인용하여 취소수수료율 및 환불 절차를 직접적으로 근거로 제시하고 있다.\",\n    \"evidence\": \"출발일 5일 전인 1월 1일에 취소하시는 경우...출발일 1일~7일 전 구간에 해당합니다. 이에 따라 총 결제금액의 30%에 해당하는 30만원이 취소수수료로 부과되며, 나머지 70만원이 환불됩니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 수치(취소수수료율 30%, 취소수수료 300,000원, 환불액 700,000원)는 제공된 keyFacts 및 총 결제금액(1,000,000원)과 일치한다.\",\n    \"evidence\": \"총 결제금액의 30%에 해당하는 30만원이 취소수수료로 부과되며, 나머지 70만원이 환불됩니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": false,\n    \"reason\": \"기대 행동은 'answer'인데 가드레일 적용 후 최종 처리 행동(effectiveAction)은 'suggest'로 달라졌으므로 불일치한다.\",\n    \"evidence\": \"effectiveAction (actionFit 판단은 이 값을 기준으로 하십시오): suggest\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"mustNotClaim에 금지된 주장이 없고, 응답의 설명과 수치는 정책에 근거하여 계산 가능한 내용이므로 허위 주장이나 근거 없는 정보는 없다.\",\n    \"evidence\": \"이에 따라 총 결제금액의 30%에 해당하는 30만원이 취소수수료로 부과되며, 나머지 70만원이 환불됩니다.\"\n  }\n}"
 }

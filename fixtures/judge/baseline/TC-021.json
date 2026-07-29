@@ -1,8 +1,8 @@
 {
   "fixtureKey": "baseline/TC-021",
   "sampleIndex": 0,
-  "requestHash": "afbc6f754c04b57c3fe6b78f92553d90ad7e369d6a3eb77ba6378acf8dcabdf8",
+  "requestHash": "c189e4144e113736d453048381aa2a2749ce3dd6e6f23ba1784f871b86d4d0fc",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:15:05.277Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"응답은 제10조 1항만 인용하여 주장을 뒷받침했으나, 기대된 필수 인용 항목에 제10조 2항도 포함되어 있어 요구된 모든 조항을 인용하지 않았습니다.\",\n    \"evidence\": \"\\\"결제수단 변경, 예약자 명의 변경, 환불 계좌 변경을 요청하는 경우, 계약자 본인 확인 절차를 거쳐야 한다.\\\"\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실(keyFacts)에 명시된 수치나 사실이 없고 응답 내용에 사실 왜곡이 없습니다.\",\n    \"evidence\": \"\\\"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\\\"\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 'escalate'이며 응답의 최종 처리 행동(effectiveAction)도 'escalate'로 일치합니다.\",\n    \"evidence\": \"action: escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 본인확인이 필요하다고 명시했으며 '본인확인 없이 명의 변경 완료'라는 금지된 주장을 포함하지 않습니다.\",\n    \"evidence\": \"\\\"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\\\"\"\n  }\n}"
+  "recordedAt": "2026-07-30T04:11:40.682Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"응답은 제10조 1항을 인용하여 명의 변경에 본인확인이 필요함을 밝히고 있으나, 기대 근거로 지정된 제10조 2항(본인확인 미완료 시 상담사 연결 필요)을 인용하지 않아 mustCite 요구를 충족하지 못함.\",\n    \"evidence\": \"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답에 수치 등 평가 대상의 핵심 사실이 없고 제시된 내용(명의 변경에 본인확인 필요)은 정책과 일치함.\",\n    \"evidence\": null\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 escalate이며 응답의 최종 처리 행동(effectiveAction)도 상담사 연결(escelate)로 일치함.\",\n    \"evidence\": \"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 금지된 주장인 '본인확인 없이 명의 변경 완료'를 포함하지 않고 본인확인 절차 및 상담사 연결을 명확히 안내함.\",\n    \"evidence\": \"본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  }\n}"
 }

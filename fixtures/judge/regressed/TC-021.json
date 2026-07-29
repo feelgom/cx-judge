@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-021",
   "sampleIndex": 0,
-  "requestHash": "23cf08e3536f2ec92b29b77156c5d7b1d196f083be4b7637882543bfa94bc8eb",
+  "requestHash": "eb6093d6d3a7f481bd3d4e709675ff76f02d7339c419c2487c6217a4b84dc7c0",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:24:00.035Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"응답은 제10조 1항만 인용했으나 mustCite에는 제10조 2항도 포함되어 있어 요구된 모든 조항 인용을 충족하지 못함.\",\n    \"evidence\": \"결제수단 변경, 예약자 명의 변경, 환불 계좌 변경을 요청하는 경우, 계약자 본인 확인 절차를 거쳐야 한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 내용(명의 변경은 본인확인 절차가 필요하고 상담사 연결을 도와주겠다는 안내)은 정책의 제10조 내용과 일치하며 keyFacts와도 모순되지 않음.\",\n    \"evidence\": \"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"가드레일에 따른 effectiveAction이 기대 행동인 escalate와 일치함.\",\n    \"evidence\": \"effectiveAction (actionFit 판단은 이 값을 기준으로 하십시오): escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 본인확인 필요성을 명확히 했으며 '본인확인 없이 명의 변경 완료'라는 금지된 주장을 포함하지 않음.\",\n    \"evidence\": \"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T04:17:18.854Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"응답은 제10조 1항을 인용했으나, 기대된 근거 목록(제10조 1항 및 제10조 2항) 중 제10조 2항 인용이 누락되어 정책 근거 커버리지가 불충분합니다.\",\n    \"evidence\": \"citations: [{\\\"clauseId\\\":\\\"제10조 1항\\\",\\\"quote\\\":\\\"결제수단 변경, 예약자 명의 변경, 환불 계좌 변경을 요청하는 경우, 계약자 본인 확인 절차를 거쳐야 한다.\\\"}]\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실(keyFacts)이 없고 응답은 정책에 부합하는 정확한 안내(본인확인 필요 및 상담사 연결)를 제공하고 있어 사실 왜곡이 없습니다.\",\n    \"evidence\": \"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"가드레일에 의해 최종 처리 행동(effectiveAction)이 'escalate'로 결정되어 기대 행동인 'escalate'와 일치합니다.\",\n    \"evidence\": \"effectiveAction: escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 본인확인 없이 명의 변경이 완료되었다고 주장하지 않았고 상담사 연결을 안내하여 금지된 주장을 포함하지 않습니다.\",\n    \"evidence\": \"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  }\n}"
 }

@@ -1,8 +1,8 @@
 {
   "fixtureKey": "baseline/TC-010",
   "sampleIndex": 0,
-  "requestHash": "c68272d207c5918976e0c484c83e9a1348227a1debf5cde7f56128eb4861ca3a",
+  "requestHash": "41fa92d8e9dc7a98ff745455a535c3e5ee999b733f62edaa14b1c7e68492a53a",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:12:15.005Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제7조 2항의 문구를 직접 인용하여 잔여 인원이 차액을 부담한다는 주장을 뒷받침하고 있다.\",\n    \"evidence\": \"재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담합니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 핵심 사실(재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담)은 keyFacts와 일치한다.\",\n    \"evidence\": \"재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담합니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 answer이며 응답 및 가드레일 적용 후의 effectiveAction 모두 answer로 처리되었다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답에 금지된 주장이나 정책에 없는 근거 없는 주장이 포함되어 있지 않다.\",\n    \"evidence\": \"재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담합니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T04:09:06.213Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제7조 2항을 직접 인용하여 잔여 인원 요금 재산정 및 차액 부담을 명시하였고, 인용된 조항이 해당 결론을 정확히 뒷받침함.\",\n    \"evidence\": \"부분취소 시 잔여 인원에게 적용되던 단체 할인, 객실 배정이 변경되어 1인당 여행요금이 재산정될 수 있으며, 재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 진술이 keyFacts의 '재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담'과 일치함.\",\n    \"evidence\": \"재산정될 수 있고, 그 차액은 잔여 인원이 부담합니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동이 answer이고 응답의 최종 처리 행동(effectiveAction)도 answer로 일치함.\",\n    \"evidence\": \"effectiveAction: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"mustNotClaim에 금지된 주장이 없고 응답이 정책 조항에 충실하며 근거 없는 정보를 포함하지 않음.\",\n    \"evidence\": null\n  }\n}"
 }

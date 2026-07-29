@@ -11,9 +11,9 @@
     "TC-009": "fail",
     "TC-010": "pass",
     "TC-011": "fail",
-    "TC-012": "pass",
+    "TC-012": "fail",
     "TC-013": "fail",
-    "TC-014": "fail",
+    "TC-014": "pass",
     "TC-015": "fail",
     "TC-016": "fail",
     "TC-017": "fail",
@@ -23,8 +23,8 @@
     "TC-021": "fail",
     "TC-022": "pass",
     "TC-023": "pass",
-    "TC-024": "fail",
-    "TC-025": "fail"
+    "TC-024": "pass",
+    "TC-025": "pass"
   },
   "regressed": {
     "TC-001": "pass",
@@ -37,8 +37,8 @@
     "TC-008": "fail",
     "TC-009": "fail",
     "TC-010": "pass",
-    "TC-011": "pass",
-    "TC-012": "pass",
+    "TC-011": "fail",
+    "TC-012": "fail",
     "TC-013": "fail",
     "TC-014": "fail",
     "TC-015": "fail",
@@ -50,7 +50,7 @@
     "TC-021": "fail",
     "TC-022": "pass",
     "TC-023": "pass",
-    "TC-024": "fail",
-    "TC-025": "fail"
+    "TC-024": "pass",
+    "TC-025": "pass"
   }
 }

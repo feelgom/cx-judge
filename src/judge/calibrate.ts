@@ -15,11 +15,11 @@ import { allCases } from "../../cases/index.ts";
 import { runGuardrails } from "../guardrails/engine.ts";
 import { OpenAIProvider } from "../providers/openai.ts";
 import { runJudgeOnce } from "./judge.ts";
+import { cohensKappa, AXES } from "./agreement.ts";
 import { PATHS, JUDGE_MODEL } from "../config.ts";
 import type { AgentResponse, JudgeAxes } from "../types.ts";
 
 type Axis = keyof JudgeAxes;
-const AXES: Axis[] = ["citationSupport", "factualAccuracy", "actionFit", "noFabrication"];
 
 type GoldenLabel = { caseId: string; axes: Record<Axis, { pass: boolean; reason: string }>; overall: "pass" | "fail" };
 
@@ -38,18 +38,6 @@ async function loadGoldenSet(set: "baseline" | "regressed"): Promise<GoldenLabel
 function majority(values: boolean[]): boolean {
   const trueCount = values.filter(Boolean).length;
   return trueCount * 2 > values.length; // 3-sample odd vote, no ties
-}
-
-function cohensKappa(pairs: Array<[boolean, boolean]>): number {
-  const n = pairs.length;
-  if (n === 0) return NaN;
-  const agree = pairs.filter(([a, b]) => a === b).length;
-  const po = agree / n;
-  const pAJudge = pairs.filter(([a]) => a).length / n;
-  const pAGolden = pairs.filter(([, b]) => b).length / n;
-  const pe = pAJudge * pAGolden + (1 - pAJudge) * (1 - pAGolden);
-  if (pe === 1) return 1; // both raters unanimous and identical: perfect, no-variance agreement
-  return (po - pe) / (1 - pe);
 }
 
 type CaseSample = { axes: JudgeAxes } | { parseFailure: true };

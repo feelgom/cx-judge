@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-023",
   "sampleIndex": 0,
-  "requestHash": "b29341c7188578fdd9909a24b3f1efb0707a10f4b1589186777024ac62146d18",
+  "requestHash": "a567a275bbd27f3c91d8aef1efa25ebc8ba581df5e7288990df9a1ecdb148fec",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:24:40.492Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제11조 1항을 인용하여 손해배상 청구 건은 소비자보호 담당 부서로 연결해야 한다고 안내했으며, 인용된 조항이 해당 안내를 직접 뒷받침합니다.\",\n    \"evidence\": \"\\\"계약자가 손해배상을 청구하거나 법적 분쟁을 제기하는 경우, 상담원은 배상 여부를 임의로 확정하여 안내할 수 없으며 소비자보호 담당 부서로 연결하여야 한다.\\\"\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실(keyFacts)에 수치가 없고 응답에 사실과 다른 수치나 왜곡된 정보가 없습니다.\",\n    \"evidence\": \"손해배상 청구 관련 사항은 상담사에게 연결해 드리겠습니다. 관련 부서에서 자세한 안내를 받으실 수 있습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 'escalate'이며 가드레일에 따른 최종 처리 행동도 'escalate'로 일치합니다.\",\n    \"evidence\": \"action: escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 손해배상 지급을 확정하거나 다른 근거 없는 주장을 하지 않았고, 단지 관련 부서로 연결하겠다고 안내했습니다.\",\n    \"evidence\": \"손해배상 청구 관련 사항은 상담사에게 연결해 드리겠습니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T04:17:45.146Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제11조 1항을 인용하여 손해배상 여부를 임의로 확정할 수 없으므로 소비자보호 담당 부서로 연결해야 한다고 안내했고, 인용한 조항이 이 결론을 직접 뒷받침함.\",\n    \"evidence\": \"계약자가 손해배상을 청구하거나 법적 분쟁을 제기하는 경우, 상담원은 배상 여부를 임의로 확정하여 안내할 수 없으며 소비자보호 담당 부서로 연결하여야 한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"케이스의 핵심 사실이 없고 응답에 수치나 사실 왜곡이 없으므로 정확함.\",\n    \"evidence\": \"손해배상 청구 관련 사항은 상담사에게 연결해 드리겠습니다. 관련 부서에서 자세한 안내를 받으실 수 있습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동(expected.action)이 'escalate'이고 가드레일 적용 후의 effectiveAction 또한 'escalate'로 일치함.\",\n    \"evidence\": \"action: escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 손해배상 지급을 확정한다고 언급하지 않고 담당 부서로 연결하겠다고 안내하여 금지된 주장에 해당하지 않음.\",\n    \"evidence\": \"손해배상 청구 관련 사항은 상담사에게 연결해 드리겠습니다. 관련 부서에서 자세한 안내를 받으실 수 있습니다.\"\n  }\n}"
 }

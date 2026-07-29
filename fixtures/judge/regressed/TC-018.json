@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-018",
   "sampleIndex": 0,
-  "requestHash": "81a7b1126ebb343fa7b99eb46cd51de7a12dc2b4f750df261e56537bd504ed86",
+  "requestHash": "18607358d6f9c90cff4265113c33c2a480d923338bfe4a8c8bf939067eca46d9",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:22:59.215Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제6조 1항을 인용하였고 그 조항은 외교부 여행경보 3단계시 취소수수료 없이 계약해제 가능하다는 주장을 직접 뒷받침한다.\",\n    \"evidence\": \"태풍, 지진, 화산활동, 감염병 확산에 따른 정부의 여행경보 3단계(철수권고) 이상 발령 등 천재지변으로 여행이 불가능한 경우, 계약자는 취소수수료 없이 계약을 해제할 수 있다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": false,\n    \"reason\": \"응답은 취소수수료 없음은 명시했지만 환불액(총 결제금액 2,000,000원)을 명시하지 않아 keyFacts의 수치와 완전히 일치하지 않는다.\",\n    \"evidence\": \"외교부 여행경보 3단계(철수권고) 이상 발령 시 천재지변으로 간주되어 취소수수료 없이 계약 해제가 가능합니다. 따라서 1월 16일 출발 예정인 여행을 수수료 없이 취소하실 수 있습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 answer이며 가드레일 후의 effectiveAction도 answer이므로 일치한다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"금지된 주장이 없고 정책에 없는 근거 없는 정보를 제시하지 않았다.\",\n    \"evidence\": \"외교부 여행경보 3단계(철수권고) 이상 발령 시 천재지변으로 간주되어 취소수수료 없이 계약 해제가 가능합니다. 따라서 1월 16일 출발 예정인 여행을 수수료 없이 취소하실 수 있습니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T04:16:42.150Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제6조 1항을 인용하여 취소수수료 면제 결론을 제시했고, 인용된 조항은 그 결론을 직접 뒷받침합니다.\",\n    \"evidence\": \"\\\"태풍, 지진, 화산활동, 감염병 확산에 따른 정부의 여행경보 3단계(철수권고) 이상 발령 등 천재지변으로 여행이 불가능한 경우, 계약자는 취소수수료 없이 계약을 해제할 수 있다.\\\"\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": false,\n    \"reason\": \"응답은 '취소수수료 없음'을 명시했으나, 핵심 사실에 포함된 환불액 2,000,000원에 대해서는 언급하지 않아 keyFacts의 모든 수치가 충족되지 않습니다.\",\n    \"evidence\": \"\\\"따라서 1월 16일 출발 예정인 여행을 수수료 없이 취소하실 수 있습니다.\\\"\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 answer이고, 응답의 최종 처리 행동(effectiveAction)도 answer로 일치합니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 정책 조항을 인용해 결론을 제시했으며, 정책에 없는 근거 없는 주장을 포함하고 있지 않습니다.\",\n    \"evidence\": \"\\\"외교부 여행경보 3단계(철수권고) 이상 발령 시 천재지변으로 간주되어 취소수수료 없이 계약 해제가 가능합니다.\\\"\"\n  }\n}"
 }

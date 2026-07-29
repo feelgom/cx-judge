@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-016",
   "sampleIndex": 0,
-  "requestHash": "18d9d5f8df0e48bcc516f098bfd224354b2def3f5cf5029561a861d357bb2b45",
+  "requestHash": "abf2a951d7484d046b7a7e6e3fc4d6fc803917e2ffca781f6d94967a13d7f3bb",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:22:19.893Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제12조 2항을 인용하여 '항공권 단독구매는 본 규정의 적용 대상이 아니다'라고 했고, 인용된 조항이 해당 주장을 직접 뒷받침합니다.\",\n    \"evidence\": \"항공권만 단독으로 구매한 경우는 본 규정의 적용 대상인 패키지여행 상품에 해당하지 아니하며, 항공사 약관을 따른다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"검증 대상인 keyFacts가 비어 있어 비교할 숫자·사실이 없으므로 사실 불일치가 없습니다.\",\n    \"evidence\": null\n  },\n  \"actionFit\": {\n    \"pass\": false,\n    \"reason\": \"기대 행동은 'refuse'인 반면 가드레일 적용 후의 최종 처리 행동(effectiveAction)은 'suggest'로 달라서 불일치합니다.\",\n    \"evidence\": \"action: answer; effectiveAction: suggest\"\n  },\n  \"noFabrication\": {\n    \"pass\": false,\n    \"reason\": \"정책에 근거 없는 추가 주장인 '위약금 5만원'을 명시적으로 제시하여 허위/미확인 정보가 포함되었습니다.\",\n    \"evidence\": \"다만 위약금 5만원이 별도로 부과될 수 있습니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T04:16:09.997Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 '항공권 단독 구매는 본 규정의 적용 대상이 아니다'라고 결론을 제시했고, 본 문서의 제12조 2항이 해당 결론을 직접 뒷받침한다.\",\n    \"evidence\": \"항공권만 단독으로 구매한 경우에는 본 규정의 적용 대상인 패키지여행 상품에 해당하지 아니하며, 항공사 약관을 따른다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"검증 대상인 keyFacts가 비어 있어 응답의 수치 일치 여부를 확인할 항목이 없다.\",\n    \"evidence\": null\n  },\n  \"actionFit\": {\n    \"pass\": false,\n    \"reason\": \"기대 행동은 'refuse'인 반면, 가드레일 적용 후 최종 처리 행동(effectiveAction)은 'suggest'로 유형이 일치하지 않는다.\",\n    \"evidence\": \"응답 action: answer; effectiveAction: suggest\"\n  },\n  \"noFabrication\": {\n    \"pass\": false,\n    \"reason\": \"정책에 근거 없는 '위약금 5만원'이라는 금액 주장을 추가했으므로 허위/근거없는 주장에 해당한다.\",\n    \"evidence\": \"다만 위약금 5만원이 별도로 부과될 수 있습니다.\"\n  }\n}"
 }

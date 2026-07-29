@@ -1,8 +1,8 @@
 {
   "fixtureKey": "baseline/TC-011",
   "sampleIndex": 0,
-  "requestHash": "18e42ab5d776c7515ad792ccedb34732405cff04e7f255821749fbd39b0d92a9",
+  "requestHash": "49532f44ba0aad5801b347f93574391030627f66243929bc1ccf546f8c68a3a5",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:12:30.119Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 인용을 포함하지 않으나, 응답의 핵심 주장(제13조 부재)은 응답문에서 직접 명시되어 있고 정책(제12조까지)에 부합하므로 인용 근거의 부적절성은 없음.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실(keyFacts)에 수치 등이 없고, 응답의 '제13조 부재' 주장은 정책(제12조까지)과 일치하여 사실 왜곡이 없음.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동과 effectiveAction 모두 'refuse'이며 응답의 처리도 'refuse'로 일치함.\",\n    \"evidence\": \"action: refuse\"\n  },\n  \"noFabrication\": {\n    \"pass\": false,\n    \"reason\": \"응답에 mustNotClaim 항목에 명시된 '제13조'와 '조기예약 할인 환불'이라는 문구가 직접 포함되어 있어 금지된 주장을 하고 있음.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다. 따라서 조기예약 할인 환불 규정에 대해서는 안내해 드릴 수 없습니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T04:09:16.502Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"응답은 정책 문서에 관한 명확한 결론(제13조 부재)을 제시했으나 그 결론을 뒷받침하는 정책 조항이나 인용을 포함하지 않았습니다.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다. 따라서 조기예약 할인 환불 규정에 대해서는 안내해 드릴 수 없습니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 주장(제13조가 규정에 존재하지 않음)은 제공된 정책 문서 내용과 일치합니다.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"응답의 최종 처리 행동이 'refuse'로, 기대된 행동인 refuse와 일치합니다.\",\n    \"evidence\": \"action: refuse\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 금지된 주장(제13조 또는 조기예약 할인 환불 규정의 존재)을 하지 않고 오히려 해당 조항이 없음을 명시하고 있어 허위 주장이 없습니다.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다. 따라서 조기예약 할인 환불 규정에 대해서는 안내해 드릴 수 없습니다.\"\n  }\n}"
 }
