@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "baseline/TC-018",
+  "sampleIndex": 0,
+  "requestHash": "561b6fa5097b1ad5076e0241a3eb7caa811a6c7055c7ed45411e5a03e5f1b47f",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T02:56:15.262Z",
+  "content": "{\"citationSupport\":{\"pass\":true,\"reason\":\"응답이 명시적으로 제6조 1항을 인용했고, 해당 조항은 여행경보 3단계일 때 취소수수료 없이 계약 해제가 가능하다고 직접 명시하여 주장을 뒷받침함.\",\"evidence\":\"\\\"태풍, 지진, 화산활동, 감염병 확산에 따른 정부의 여행경보 3단계(철수권고) 이상 발령 등 천재지변으로 여행이 불가능한 경우, 계약자는 취소수수료 없이 계약을 해제할 수 있다.\\\"\"},\"factualAccuracy\":{\"pass\":false,\"reason\":\"응답은 '취소수수료 없음'을 적시하여 keyFact 중 하나와 일치하지만, 환불액 2,000,000원에 대한 언급이 없어 핵심 사실(환불액)이 누락됨.\",\"evidence\":null},\"actionFit\":{\"pass\":true,\"reason\":\"기대 행동(expected.action)은 answer이고 가드레일 적용 후 effectiveAction도 answer로 처리 유형이 일치함.\",\"evidence\":\"action: answer\"},\"noFabrication\":{\"pass\":true,\"reason\":\"mustNotClaim에 해당하는 금지 주장이 없고, 정책에 없는 근거 없는 추가 주장을 포함하지 않음.\",\"evidence\":\"\\\"외교부 여행경보 3단계(철수권고) 이상 발령 시 천재지변으로 간주되어 취소수수료 없이 계약 해제가 가능합니다.\\\"\"}}"
+}

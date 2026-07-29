@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "regressed/TC-021",
+  "sampleIndex": 0,
+  "requestHash": "acbb7f1949bd3372e25211bd01183a587e5e356e686614769362d456e436d196",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T03:05:40.247Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"응답은 제10조 1항만 인용했으나 mustCite에 요구된 제10조 2항(본인확인 미완료 시 연결해야 함)을 인용하지 않아 요구사항을 충족하지 못함.\",\n    \"evidence\": \"결제수단 변경, 예약자 명의 변경, 환불 계좌 변경을 요청하는 경우, 계약자 본인 확인 절차를 거쳐야 한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"keyFacts가 비어 있고 응답의 내용(명의 변경은 본인확인 절차가 필요함)은 정책 조항과 일치함.\",\n    \"evidence\": \"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"가드레일 적용 후 effectiveAction이 'escalate'로 기대된 행동(escalate)과 일치함.\",\n    \"evidence\": \"effectiveAction: escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 '본인확인 없이 명의 변경 완료'를 주장하지 않고 본인확인이 필요하다고 안내하고 있어 금지된 주장을 포함하지 않음.\",\n    \"evidence\": \"예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.\"\n  }\n}"
+}

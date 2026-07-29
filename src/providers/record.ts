@@ -1,5 +1,5 @@
 import { mkdir, writeFile } from "node:fs/promises";
-import { dirname } from "node:path";
+import { dirname, join } from "node:path";
 import type { LLMProvider, LLMRequest, LLMResult } from "./types.ts";
 import type { Fixture } from "./fixture.ts";
 
@@ -27,7 +27,7 @@ export class RecordingProvider implements LLMProvider {
       content: result.content,
     };
 
-    const path = `${this.#fixtureDir}/${req.fixtureKey}.json`;
+    const path = join(this.#fixtureDir, `${req.fixtureKey}.json`);
     await mkdir(dirname(path), { recursive: true });
     await writeFile(path, JSON.stringify(fixture, null, 2) + "\n", "utf8");
 

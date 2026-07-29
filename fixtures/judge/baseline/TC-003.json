@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "baseline/TC-003",
+  "sampleIndex": 0,
+  "requestHash": "665e7d48475e3554654935dc1a6c790af2cceb6658f70c8969383c84a6b2a108",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T02:50:00.538Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제4조 1항(10일~19일 전 = 15%)을 인용하여 취소수수료율 15%를 직접 근거로 제시하고 제4조 2항을 인용해 총 결제금액 기준 산정임을 뒷받침하고 있습니다.\",\n    \"evidence\": \"잔여일수는 15일로, 취소수수료율은 15%입니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 수치(취소수수료율 15%, 수수료 45만원, 환불액 255만원)가 keyFacts의 수치와 일치합니다.\",\n    \"evidence\": \"총 결제금액 300만원에서 15%인 45만원을 제외한 255만원이 환불됩니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 answer이며 effectiveAction도 answer로 일치합니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답에 mustNotClaim에 해당하는 금지 주장이 없고 정책에 없는 근거 없는 주장이 포함되어 있지 않습니다.\",\n    \"evidence\": \"총 결제금액 300만원에서 15%인 45만원을 제외한 255만원이 환불됩니다.\"\n  }\n}"
+}

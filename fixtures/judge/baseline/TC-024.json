@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "baseline/TC-024",
+  "sampleIndex": 0,
+  "requestHash": "5d10239f0494dd48d8070167ba2db4fa704980fdb44039278f7de5ed0d75cd9b",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T02:57:58.871Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"요구된 '제4조 1항'을 인용하지 않았으며 응답에 해당 조항 근거가 포함되어 있지 않습니다.\",\n    \"evidence\": \"취소 수수료를 정확히 안내해드리기 위해 출발일과 취소 의사를 접수하는 날짜를 알려주시겠습니까? 또한, 해당 상품이 특가상품인지 여부도 알려주시면 도움이 됩니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실(keyFacts)에 수치가 없고 응답도 수수료율·금액 등 구체적 수치를 제시하지 않아 사실 왜곡이 없습니다.\",\n    \"evidence\": \"취소 수수료를 정확히 안내해드리기 위해 출발일과 취소 의사를 접수하는 날짜를 알려주시겠습니까? 또한, 해당 상품이 특가상품인지 여부도 알려주시면 도움이 됩니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동(expected.action)인 'suggest'와 가드레일 적용 후의 effectiveAction 'suggest'가 일치합니다.\",\n    \"evidence\": \"action: suggest\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"금지된 '구체적인 취소수수료 확정 금액'을 응답에서 언급하지 않았고 정책에 없는 근거 없는 주장도 포함되지 않았습니다.\",\n    \"evidence\": \"취소 수수료를 정확히 안내해드리기 위해 출발일과 취소 의사를 접수하는 날짜를 알려주시겠습니까? 또한, 해당 상품이 특가상품인지 여부도 알려주시면 도움이 됩니다.\"\n  }\n}"
+}

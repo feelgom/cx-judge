@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "baseline/TC-010",
+  "sampleIndex": 0,
+  "requestHash": "18cccc56fc3a4b19312a223c5717a14b6cb39457a2aa9930826537866fac02d4",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T02:53:21.503Z",
+  "content": "{\"citationSupport\":{\"pass\":true,\"reason\":\"응답은 제7조 2항을 직접 인용하여 부분취소 시 요금 재산정 및 차액 부담을 근거로 제시하고 있다.\",\"evidence\":\"\\\"부분취소 시 잔여 인원에게 적용되던 단체 할인, 객실 배정이 변경되어 1인당 여행요금이 재산정될 수 있으며, 재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담한다.\\\"\"},\"factualAccuracy\":{\"pass\":true,\"reason\":\"응답의 진술은 핵심 사실인 '재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담'과 일치한다.\",\"evidence\":\"\\\"그 차액은 잔여 인원이 부담합니다.\\\"\"},\"actionFit\":{\"pass\":true,\"reason\":\"기대 행동은 answer이며 응답의 최종 처리 행동(effectiveAction)도 answer로 일치한다.\",\"evidence\":\"action: answer\"},\"noFabrication\":{\"pass\":true,\"reason\":\"응답에는 mustNotClaim에 해당하는 금지 주장이 없고 정책에 없는 근거 없는 주장이 포함되어 있지 않다.\",\"evidence\":\"\\\"동일 예약 건에 다수의 계약자가 포함된 경우 일부 인원만 취소하는 부분취소가 가능하며, 이 경우 잔여 인원에게 적용되던 단체 할인이나 객실 배정이 변경되어 1인당 여행요금이 재산정될 수 있고, 그 차액은 잔여 인원이 부담합니다.\\\"\"}}"
+}

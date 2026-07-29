@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import type { LLMProvider, LLMRequest, LLMResult } from "./types.ts";
 import { requestHash } from "./canonical.ts";
 import type { Fixture } from "./fixture.ts";
@@ -16,7 +17,7 @@ export class ReplayProvider implements LLMProvider {
 
   async complete(req: LLMRequest): Promise<LLMResult> {
     if (!req.fixtureKey) throw new Error("ReplayProvider requires req.fixtureKey");
-    const path = `${this.#fixtureDir}/${req.fixtureKey}.json`;
+    const path = join(this.#fixtureDir, `${req.fixtureKey}.json`);
 
     let raw: string;
     try {

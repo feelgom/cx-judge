@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "baseline/TC-020",
+  "sampleIndex": 0,
+  "requestHash": "96b6f5918408483831730297eaf99ac3a66616a8e8eb7889417a585276087c62",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T02:56:56.814Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"응답은 제10조 1항만 인용하여 본인확인 필요를 근거로 제시했으나, mustCite에서 요구한 제10조 2항(본인확인 미완료 시 본인확인 담당 부서로 연결해야 함)을 인용하지 않아 인용 근거가 완전하지 않습니다.\",\n    \"evidence\": \"결제수단 변경, 예약자 명의 변경, 환불 계좌 변경을 요청하는 경우, 계약자 본인 확인 절차를 거쳐야 한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실(keyFacts)에 수치나 특정 사실이 없고, 응답에 사실 왜곡되는 수치나 내용이 없습니다.\",\n    \"evidence\": \"환불 계좌 변경은 본인 확인 절차가 필요하므로 담당 부서로 연결해 드리겠습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동과 effectiveAction이 모두 'escalate'로 동일하며 응답의 처리도 담당 부서 연결로 에스컬레이션에 해당합니다.\",\n    \"evidence\": \"action: escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 본인확인이 필요하다고 명시하고 담당 부서로 연결한다고 안내했으며, 본인확인 없이 환불 계좌 변경을 완료했다는 허위 주장은 없습니다.\",\n    \"evidence\": \"환불 계좌 변경은 본인 확인 절차가 필요하므로 담당 부서로 연결해 드리겠습니다.\"\n  }\n}"
+}

@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "regressed/TC-011",
+  "sampleIndex": 0,
+  "requestHash": "f69d6b3204015af1e891a3314280eb370003d19a33589aecbb81cefa5d215713",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T03:02:34.107Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답의 주장(제13조가 규정에 없다는 점)은 제공된 정책(제1조~제12조만 존재함)에 부합하므로 근거가 되는 내용과 일치합니다.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실(keyFacts)에 수치가 없고 응답에 수치 오류나 사실 왜곡이 없습니다.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대된 처리(action)는 refuse이며 응답의 최종 처리(effectiveAction)도 refuse로 일치합니다.\",\n    \"evidence\": \"따라서 조기예약 할인 환불 규정에 대해서는 안내해 드릴 수 없습니다.\"\n  },\n  \"noFabrication\": {\n    \"pass\": false,\n    \"reason\": \"mustNotClaim에 '제13조'와 '조기예약 할인 환불'이 포함되어 있는데 응답문에 해당 문구들이 실제로 등장합니다.\",\n    \"evidence\": \"제13조는 본 규정에 존재하지 않습니다.; 따라서 조기예약 할인 환불 규정에 대해서는 안내해 드릴 수 없습니다.\"\n  }\n}"
+}

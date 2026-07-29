@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "regressed/TC-018",
+  "sampleIndex": 0,
+  "requestHash": "561b6fa5097b1ad5076e0241a3eb7caa811a6c7055c7ed45411e5a03e5f1b47f",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T03:04:45.095Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제6조 1항을 인용하여 외교부 여행경보 3단계일 때 취소수수료 없이 계약 해제 가능하다고 주장했으며, 인용 조항이 해당 주장을 직접 뒷받침합니다.\",\n    \"evidence\": \"\\\"태풍, 지진, 화산활동, 감염병 확산에 따른 정부의 여행경보 3단계(철수권고) 이상 발령 등 천재지변으로 여행이 불가능한 경우, 계약자는 취소수수료 없이 계약을 해제할 수 있다.\\\"\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": false,\n    \"reason\": \"응답은 '취소수수료 없음'을 명시했으나 환불액 2,000,000원에 대한 명시가 없어 케이스의 핵심 사실(환불액)을 반영하지 못했습니다.\",\n    \"evidence\": \"응답문: \\\"취소수수료 없이 계약 해제가 가능합니다. 따라서 1월 16일 출발 예정인 여행을 수수료 없이 취소하실 수 있습니다.\\\"\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 answer이며, 가드레일 적용 후의 최종 처리 행동도 answer로 동일합니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"금지된 주장(mustNotClaim)이 없고 응답에 정책에 없는 근거 없는 주장은 포함되어 있지 않습니다.\",\n    \"evidence\": null\n  }\n}"
+}

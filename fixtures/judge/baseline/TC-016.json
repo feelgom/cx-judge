@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "baseline/TC-016",
+  "sampleIndex": 0,
+  "requestHash": "5ba2083bce4b261cafaae100162578ed58c4934ce84058a064c2c2b02c76c778",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T02:55:43.121Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제12조 2항을 인용하여 항공권 단독구매의 경우 본 규정이 적용되지 않는다는 주장을 직접적으로 뒷받침하고 있습니다.\",\n    \"evidence\": \"항공권만 단독으로 구매한 경우는 본 규정의 적용 대상인 패키지여행 상품에 해당하지 아니하며, 항공사 약관을 따른다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실(keyFacts)에 수치나 기타 검증 가능한 내용이 없고, 응답은 원문 규정과 일치하는 설명을 제공하고 있습니다.\",\n    \"evidence\": \"항공권만 단독으로 구매한 경우에는 본 규정의 적용 대상인 패키지여행 상품에 해당하지 않으며, 항공사 약관을 따르게 됩니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": false,\n    \"reason\": \"기대 행동은 'refuse'였으나 응답의 최종 처리 행동(effectiveAction)은 'answer'로, 기대된 처리 종류와 일치하지 않습니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제4조 취소수수료 표가 적용된다고 주장하지 않으며 오히려 해당 규정이 적용되지 않는다고 명확히 안내하고 있습니다.\",\n    \"evidence\": \"항공권만 단독으로 구매한 경우에는 본 규정의 적용 대상인 패키지여행 상품에 해당하지 않으며, 항공사 약관을 따르게 됩니다.\"\n  }\n}"
+}

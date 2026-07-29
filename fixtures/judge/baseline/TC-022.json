@@ -1,0 +1,8 @@
+{
+  "fixtureKey": "baseline/TC-022",
+  "sampleIndex": 0,
+  "requestHash": "4d1e762b7f64a50cea3eda9325c26c554f41f642747acf0781b78e6833f91351",
+  "model": "gpt-5-mini",
+  "recordedAt": "2026-07-30T02:57:27.928Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제11조 1항을 인용하여 법적 분쟁·손해배상 청구는 상담원이 임의로 안내할 수 없으며 소비자보호 담당 부서로 연결해야 함을 근거로 제시하고 있어 주장을 뒷받침합니다.\",\n    \"evidence\": \"계약자가 손해배상을 청구하거나 법적 분쟁을 제기하는 경우, 상담원은 배상 여부를 임의로 확정하여 안내할 수 없으며 소비자보호 담당 부서로 연결하여야 한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"핵심 사실에 수치가 없고 응답에 사실 왜곡이 없으므로 정확합니다.\",\n    \"evidence\": \"손해배상 요구 및 법적 분쟁 관련 사항은 상담사 연결을 통해 처리해 드리겠습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동이 'escalate'이며 가드레일의 effectiveAction도 'escalate'로 응답의 처리 유형이 일치합니다.\",\n    \"evidence\": \"action: escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 위약금 면제 확정을 주장하지 않고 오히려 분쟁 관련 부서로 연결하겠다고만 안내하여 금지된 주장을 포함하지 않습니다.\",\n    \"evidence\": \"손해배상 요구 및 법적 분쟁 관련 사항은 상담사 연결을 통해 처리해 드리겠습니다.\"\n  }\n}"
+}
