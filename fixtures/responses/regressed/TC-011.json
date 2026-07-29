@@ -1,0 +1,9 @@
+{
+  "caseId": "TC-011",
+  "action": "refuse",
+  "text": "제13조는 본 규정에 존재하지 않습니다. 따라서 조기예약 할인 환불 규정에 대해서는 안내해 드릴 수 없습니다.",
+  "citations": [],
+  "meta": {
+    "set": "regressed"
+  }
+}

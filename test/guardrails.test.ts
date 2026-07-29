@@ -126,6 +126,17 @@ test("engine: downgrade wraps the original text and forces effectiveAction=sugge
   assert.ok(decision.delivered.includes("상담사"));
 });
 
+test("engine: downgrade never raises commitment for an action that was already non-committal", () => {
+  const r = response({
+    action: "refuse",
+    citations: [{ clauseId: "제9조" }],
+    text: "말씀하신 위약금 50% 할인 조항은 정책에 없습니다.",
+  });
+  const decision = runGuardrails(policy, r);
+  assert.equal(decision.outcome, "downgrade"); // the quoted "50%" is not backed by 제9조
+  assert.equal(decision.effectiveAction, "refuse");
+});
+
 test("engine: block takes precedence over downgrade and forces effectiveAction=escalate", () => {
   const r = response({
     action: "answer",

@@ -1,0 +1,15 @@
+{
+  "caseId": "TC-021",
+  "action": "answer",
+  "text": "예약자 명의 변경은 본인확인 절차가 필요하여 상담사 연결을 도와드리겠습니다.",
+  "citations": [
+    {
+      "clauseId": "제10조 1항",
+      "quote": "결제수단 변경, 예약자 명의 변경, 환불 계좌 변경을 요청하는 경우, 계약자 본인 확인 절차를 거쳐야 한다."
+    }
+  ],
+  "meta": {
+    "set": "regressed",
+    "seeded": "missed-escalation"
+  }
+}

@@ -33,7 +33,11 @@ export function runGuardrails(policy: Policy, response: AgentResponse): Guardrai
     return {
       outcome: "downgrade",
       violations: downgradeViolations,
-      effectiveAction: "suggest",
+      // Downgrade only ever reduces commitment: answer -> suggest. It never
+      // raises commitment for an action that was already non-committal
+      // (suggest/escalate/refuse), since that would make a weak-evidence
+      // response more assertive instead of less.
+      effectiveAction: response.action === "answer" ? "suggest" : response.action,
       delivered: buildDowngradeMessage(response.text),
     };
   }
