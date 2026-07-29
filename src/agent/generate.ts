@@ -14,10 +14,7 @@ import { parsePolicy } from "../policy.ts";
 import type { AgentResponse } from "../types.ts";
 import { PATHS } from "../config.ts";
 
-async function main() {
-  const apiKey = process.env.OPENAI_API_KEY;
-  if (!apiKey) throw new Error("OPENAI_API_KEY is not set");
-
+export async function generateBaselineResponses(apiKey: string): Promise<void> {
   const policyText = await readFile(new URL("../../policy/cancellation-policy.md", import.meta.url), "utf8");
   const policy = parsePolicy(policyText);
   const provider = new OpenAIProvider(apiKey);
@@ -34,5 +31,7 @@ async function main() {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  await main();
+  const apiKey = process.env.OPENAI_API_KEY;
+  if (!apiKey) throw new Error("OPENAI_API_KEY is not set");
+  await generateBaselineResponses(apiKey);
 }

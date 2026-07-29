@@ -52,11 +52,26 @@ export class OpenAIProvider implements LLMProvider {
     }
 
     const json = (await res.json()) as {
-      choices?: Array<{ message?: { content?: string } }>;
+      choices?: Array<{ message?: { content?: string }; finish_reason?: string }>;
+      usage?: { completion_tokens?: number; completion_tokens_details?: { reasoning_tokens?: number } };
     };
-    const content = json.choices?.[0]?.message?.content;
+    const choice = json.choices?.[0];
+    const content = choice?.message?.content;
     if (typeof content !== "string") {
       throw new Error(`OpenAI response missing choices[0].message.content: ${JSON.stringify(json)}`);
+    }
+
+    // Reasoning models can burn the whole completion budget on reasoning and
+    // return an empty string with finish_reason "length". Downstream that looks
+    // like a malformed verdict, which sends you hunting through the parser for
+    // a bug that lives in the token budget. Name it here instead.
+    if (content.trim() === "") {
+      const reasoning = json.usage?.completion_tokens_details?.reasoning_tokens;
+      throw new Error(
+        `OpenAI returned empty content for ${req.model} (finish_reason=${choice?.finish_reason ?? "unknown"}, ` +
+          `completion_tokens=${json.usage?.completion_tokens ?? "?"}, reasoning_tokens=${reasoning ?? "?"}). ` +
+          `maxTokens was ${req.maxTokens}; raise it so the model has budget left for the answer.`,
+      );
     }
 
     return { content, requestHash: requestHash(req), model: req.model };

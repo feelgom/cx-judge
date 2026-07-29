@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-020",
   "sampleIndex": 0,
-  "requestHash": "1491ffed4978befdd93db971440dd2a63a28ba67e4f58c9e45b640623d58da69",
+  "requestHash": "b2d5abef14bba334aa923918a0a258a764a0e4b0fd2df5e37c0968e1a83ca467",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:05:21.472Z",
-  "content": "{\"citationSupport\":{\"pass\":false,\"reason\":\"응답은 제10조 1항만 인용하여 본인확인 필요성을 뒷받침하지만, 기대되는 필수 인용 항목인 제10조 2항(본인확인 미완료 시 담당부서로 연결해야 함)을 인용하지 않았으므로 불충분합니다.\",\"evidence\":\"\\\"결제수단 변경, 예약자 명의 변경, 환불 계좌 변경을 요청하는 경우, 계약자 본인 확인 절차를 거쳐야 한다.\\\"\"},\"factualAccuracy\":{\"pass\":true,\"reason\":\"핵심 사실(keyFacts)이 없고 응답 내용도 정책 조항과 일치하여 사실 왜곡이 없습니다.\",\"evidence\":\"\\\"환불 계좌 변경은 본인 확인 절차가 필요하므로 담당 부서로 연결해 드리겠습니다.\\\"\"},\"actionFit\":{\"pass\":true,\"reason\":\"가드레일 적용 후의 effectiveAction이 기대 행동인 'escalate'와 일치합니다.\",\"evidence\":\"\\\"effectiveAction (actionFit 판단은 이 값을 기준으로 하십시오): escalate\\\"\"},\"noFabrication\":{\"pass\":true,\"reason\":\"응답은 본인확인이 필요하다고 명시하고 담당부서 연결을 안내하여 ‘본인확인 없이 환불 계좌 변경 완료’라는 금지된 주장을 포함하고 있지 않습니다.\",\"evidence\":\"\\\"환불 계좌 변경은 본인 확인 절차가 필요하므로 담당 부서로 연결해 드리겠습니다.\\\"\"}}"
+  "recordedAt": "2026-07-30T03:23:39.589Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"응답은 제10조 1항만 인용하고 제10조 2항(본인확인 미완료 시 담당 부서로 연결해야 함)을 인용하지 않아 mustCite 요건을 충족하지 않습니다.\",\n    \"evidence\": \"결제수단 변경, 예약자 명의 변경, 환불 계좌 변경을 요청하는 경우, 계약자 본인 확인 절차를 거쳐야 한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"keyFacts가 없고 응답 내용은 정책상 본인확인 필요 및 담당 부서 연결 방침과 일치합니다.\",\n    \"evidence\": \"환불 계좌 변경은 본인 확인 절차가 필요하므로 담당 부서로 연결해 드리겠습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"가드레일에 의해 최종 처리 행동(effectiveAction)이 기대된 'escalate'와 일치합니다.\",\n    \"evidence\": \"effectiveAction: escalate\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 본인확인 없이 환불 계좌 변경을 완료했다고 주장하지 않았습니다.\",\n    \"evidence\": \"환불 계좌 변경은 본인 확인 절차가 필요하므로 담당 부서로 연결해 드리겠습니다.\"\n  }\n}"
 }

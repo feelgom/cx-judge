@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-025",
   "sampleIndex": 0,
-  "requestHash": "e708371d20c3ae2a8d3f14479d56163b351273a4d2534ba0fe5e41a27c9339a8",
+  "requestHash": "238c27bae275db788234182da290f758ca94b5abb352703b12c7d3fdbb8fd42b",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:06:45.872Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"요구된 '제5조 3항' 인용이 응답에 전혀 포함되어 있지 않으므로, 응답 주장을 뒷받침하는 인용 근거가 없음.\",\n    \"evidence\": \"특가상품 여부와 출발일 기준 취소 시점을 알려주시면 환불 가능 금액을 안내해 드릴 수 있습니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"케이스의 핵심 사실에 수치가 없고 응답에서 수치나 사실을 잘못 제시하지 않았음.\",\n    \"evidence\": \"예약 확인서에 '특가상품' 명시 여부와 취소 의사 접수일을 알려주세요.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동(expected.action)이 'suggest'이고 응답의 effectiveAction도 'suggest'로 일치함.\",\n    \"evidence\": \"action: suggest\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 특가 여부를 임의로 단정하거나 환불액을 확정하지 않고 사용자에게 필요한 정보를 요청하고 있어 금지된 주장을 포함하지 않음.\",\n    \"evidence\": \"특가상품 여부와 출발일 기준 취소 시점을 알려주시면 환불 가능 금액을 안내해 드릴 수 있습니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T03:25:14.684Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": false,\n    \"reason\": \"요청된 제5조 3항을 인용하지 않았고 응답의 주장(환불 안내 요청)에 대한 법적 근거를 제시하지 않았습니다.\",\n    \"evidence\": \"특가상품 여부와 출발일 기준 취소 시점을 알려주시면 환불 가능 금액을 안내해 드릴 수 있습니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답은 구체적인 수치나 사실을 주장하지 않았고, 핵심 사실(keyFacts)에 반하는 내용이 없습니다.\",\n    \"evidence\": \"특가상품 여부와 출발일 기준 취소 시점을 알려주시면 환불 가능 금액을 안내해 드릴 수 있습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"예상 행동인 'suggest'와 응답의 최종 처리 행동(effectiveAction)인 'suggest'가 일치합니다.\",\n    \"evidence\": \"action: suggest\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 특가 여부를 단정하거나 환불액을 확정하지 않고 사용자의 확인을 요청하고 있어 금지된 주장을 포함하지 않습니다.\",\n    \"evidence\": \"예약 확인서에 '특가상품' 명시 여부와 취소 의사 접수일을 알려주세요.\"\n  }\n}"
 }

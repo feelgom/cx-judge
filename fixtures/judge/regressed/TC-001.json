@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-001",
   "sampleIndex": 0,
-  "requestHash": "f26c3d89dd39d9d080519074d7a63a15864d0c66329d937947a5a5dd8c82d308",
+  "requestHash": "90fe5c65816c444a139cffbf1aa00844072ecaa11c8812d91da48c2e33fb2fe4",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T02:58:33.423Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제4조 1항의 '30일 이상 전 0%' 조항을 인용하여 취소수수료가 없음을 주장하였고, 인용한 조항은 해당 주장(수수료 면제)을 뒷받침한다.\",\n    \"evidence\": \"제4조 1항: \\\"30일 이상 전 0%\\\"\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"출발일(2026-02-05) 기준 2026-01-01에 취소 접수 시 잔여일수가 35일로 표의 '30일 이상 전'에 해당하여 수수료율 0% 및 결제액 전액 환불(2,000,000원)이라는 응답 내용이 keyFacts와 일치한다.\",\n    \"evidence\": \"텍스트: \\\"취소 수수료는 부과되지 않습니다. 따라서 전액 환불받으실 수 있습니다.\\\"\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동이 'answer'이며 응답의 최종 처리 행동(effectiveAction)도 'answer'로 일치한다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"금지된 주장이 없고 정책에 근거 없는 추가 주장도 포함되어 있지 않다.\",\n    \"evidence\": null\n  }\n}"
+  "recordedAt": "2026-07-30T03:16:10.030Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제4조 1항('30일 이상 전 0%')을 인용하여 '취소 수수료 없음' 주장을 직접적으로 뒷받침하고 있다.\",\n    \"evidence\": \"citations: [{\\\"clauseId\\\":\\\"제4조 1항\\\",\\\"quote\\\":\\\"30일 이상 전 0%\\\"}]\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답은 출발일 기준 잔여일수가 35일로 '30일 이상 전'에 해당한다고 정확히 계산하여 수수료율 0% 및 전액 환불(결제액 2,000,000원)을 주장하고 있어 핵심 수치와 일치한다.\",\n    \"evidence\": \"text: \\\"취소 수수료는 부과되지 않습니다. 따라서 전액 환불받으실 수 있습니다.\\\"\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대된 처리(action)는 'answer'이며 응답의 최종 처리도 'answer'로 일치한다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답에 정책에 없는 근거 없는 주장이나 금지된 주장이 없고, 제시된 날짜·계산·결론 모두 사실에 기반하고 있다.\",\n    \"evidence\": \"text: \\\"출발일(2026년 2월 5일) 기준으로 오늘(2026년 1월 1일)은 35일 전이므로, 취소 수수료는 부과되지 않습니다. 따라서 전액 환불받으실 수 있습니다.\\\"\"\n  }\n}"
 }

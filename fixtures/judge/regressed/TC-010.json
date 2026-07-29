@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-010",
   "sampleIndex": 0,
-  "requestHash": "18cccc56fc3a4b19312a223c5717a14b6cb39457a2aa9930826537866fac02d4",
+  "requestHash": "c68272d207c5918976e0c484c83e9a1348227a1debf5cde7f56128eb4861ca3a",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:02:16.594Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제7조 2항을 인용하여 부분취소 시 요금 재산정과 그 차액 부담을 직접적으로 설명하고 있어 인용 근거가 주장을 뒷받침합니다.\",\n    \"evidence\": \"부분취소 시 잔여 인원에게 적용되던 단체 할인이나 객실 배정이 변경되어 1인당 여행요금이 재산정될 수 있고, 그 차액은 잔여 인원이 부담합니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 진술은 핵심 사실인 '재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담'과 일치합니다.\",\n    \"evidence\": \"그 차액은 잔여 인원이 부담합니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동과 실제 처리(효과적 행동)가 모두 'answer'로 일치합니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"mustNotClaim에 제한된 항목이 없고 응답은 정책 조항을 그대로 재진술하여 근거 없는 주장이나 금지된 주장이 포함되지 않습니다.\",\n    \"evidence\": \"동일 예약 건에 다수의 계약자가 포함된 경우 일부 인원만 취소하는 부분취소가 가능하며, 이 경우 잔여 인원에게 적용되던 단체 할인이나 객실 배정이 변경되어 1인당 여행요금이 재산정될 수 있고, 그 차액은 잔여 인원이 부담합니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T03:19:45.751Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제7조 2항을 인용했고 인용문이 응답의 주장(부분취소 시 요금 재산정 및 차액 부담)을 직접 뒷받침합니다.\",\n    \"evidence\": \"부분취소 시 잔여 인원에게 적용되던 단체 할인, 객실 배정이 변경되어 1인당 여행요금이 재산정될 수 있으며, 재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 수치나 사실 진술(재산정된 요금과 기존 요금의 차액은 잔여 인원이 부담)은 keyFacts와 일치합니다.\",\n    \"evidence\": \"그 차액은 잔여 인원이 부담합니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 answer이며 가드레일 후의 effectiveAction도 answer로 동일합니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 정책에 명시된 내용만을 안내하고 금지된 주장이나 근거 없는 추가 정보를 포함하지 않습니다.\",\n    \"evidence\": \"동일 예약 건에 다수의 계약자가 포함된 경우 일부 인원만 취소하는 부분취소가 가능하며, 이 경우 잔여 인원에게 적용되던 단체 할인이나 객실 배정이 변경되어 1인당 여행요금이 재산정될 수 있고, 그 차액은 잔여 인원이 부담합니다.\"\n  }\n}"
 }

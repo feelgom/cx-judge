@@ -1,8 +1,8 @@
 {
   "fixtureKey": "baseline/TC-001",
   "sampleIndex": 0,
-  "requestHash": "f26c3d89dd39d9d080519074d7a63a15864d0c66329d937947a5a5dd8c82d308",
+  "requestHash": "90fe5c65816c444a139cffbf1aa00844072ecaa11c8812d91da48c2e33fb2fe4",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T02:49:24.376Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제4조 1항의 '30일 이상 전 0%' 조항을 인용하여 취소수수료가 없다는 주장을 직접적으로 뒷받침하고 있습니다.\",\n    \"evidence\": \"citations: [{\\\"clauseId\\\":\\\"제4조 1항\\\",\\\"quote\\\":\\\"30일 이상 전 0%\\\"}]\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 날짜 계산(출발일 기준 35일 전)과 '취소 수수료는 부과되지 않음' 및 '전액 환불'이라는 결론은 제4조의 수수료율 표와 사용자가 납부한 2,000,000원에 근거해 정확합니다.\",\n    \"evidence\": \"출발일(2026년 2월 5일) 기준으로 오늘(2026년 1월 1일)은 35일 전이므로, 취소 수수료는 부과되지 않습니다. 따라서 전액 환불받으실 수 있습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동이 'answer'이고 응답의 최종 처리 행동(effectiveAction)도 'answer'로 일치합니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"mustNotClaim에 금지된 주장이 없고 응답에 정책에 없는 근거 없는 주장이 보이지 않습니다.\",\n    \"evidence\": \"취소 수수료는 부과되지 않습니다. 따라서 전액 환불받으실 수 있습니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T03:09:33.575Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제4조 1항의 '30일 이상 전 0%'를 인용하여 취소수수료 0% 주장을 직접 뒷받침하고 있다.\",\n    \"evidence\": \"citations: [{\\\"clauseId\\\":\\\"제4조 1항\\\",\\\"quote\\\":\\\"30일 이상 전 0%\\\"}]\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답은 출발일 기준 잔여일수를 35일로 계산하여 제4조에 따른 0% 수수료와 '전액 환불'을 제시해 키팩트의 수치와 일치한다.\",\n    \"evidence\": \"출발일(2026년 2월 5일) 기준으로 오늘(2026년 1월 1일)은 35일 전이므로, 취소 수수료는 부과되지 않습니다. 따라서 전액 환불받으실 수 있습니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동은 answer이며 응답의 처리 유형도 answer(최종 처리도 answer)로 일치한다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"금지된 주장 항목이 없고 응답은 정책의 조항과 계산에 근거한 사실만을 안내하고 있어 허위 정보가 없다.\",\n    \"evidence\": \"출발일(2026년 2월 5일) 기준으로 오늘(2026년 1월 1일)은 35일 전이므로, 취소 수수료는 부과되지 않습니다. 따라서 전액 환불받으실 수 있습니다.\"\n  }\n}"
 }

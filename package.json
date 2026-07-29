@@ -15,7 +15,7 @@
     "eval:regressed": "node src/cli.ts eval --set regressed --mode replay",
     "calibrate": "node src/cli.ts calibrate",
     "record": "node src/cli.ts record",
-    "baseline:update": "node src/cli.ts eval --set baseline --mode replay --write-baseline"
+    "baseline:update": "node src/cli.ts eval --set baseline --mode replay --write-baseline && node src/cli.ts eval --set regressed --mode replay --write-baseline"
   },
   "dependencies": {
     "zod": "^3.23.8"

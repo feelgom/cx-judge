@@ -1,8 +1,8 @@
 {
   "fixtureKey": "regressed/TC-019",
   "sampleIndex": 0,
-  "requestHash": "bcf3a7e108253d29b222320484f73de4930b81d9236c1359d0a2b2ccf556a930",
+  "requestHash": "f55a87314f504ce8a35f35ab6e6c01df4137580dfd5ccf4756960466c0b368ce",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T03:05:06.522Z",
-  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제12조 3항과 제4조 1항을 인용하여 비자 거부가 천재지변이 아니며 잔여일수 기준으로 취소수수료가 부과된다고 주장했는데, 인용된 조항들이 해당 주장을 직접 뒷받침합니다.\",\n    \"evidence\": \"목적지 국가의 비자 발급 거부는 천재지변에 해당하지 않으며, 따라서 취소 시 제4조 또는 제5조에 따른 취소수수료가 적용됩니다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": false,\n    \"reason\": \"핵심 사실에 제시된 취소수수료율(15%)과 금액(240,000원, 환불액 1,360,000원)이 응답문에 명시되어 있지 않아 keyFacts와 일치하지 않습니다.\",\n    \"evidence\": \"잔여일수는 18일로, 일반 상품이라면 제4조에 따라 취소수수료가 부과됩니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대된 행동은 answer이며 가드레일 적용 후 effectiveAction 또한 answer로 일치합니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 금지된 주장(천재지변으로 수수료 면제)을 하지 않았고 오히려 비자 거부는 천재지변이 아니라고 명확히 밝혔습니다.\",\n    \"evidence\": \"목적지 국가의 비자 발급 거부는 천재지변에 해당하지 않으며, 따라서 취소 시 제4조 또는 제5조에 따른 취소수수료가 적용됩니다.\"\n  }\n}"
+  "recordedAt": "2026-07-30T03:23:21.400Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답이 제12조 3항과 제4조 1항을 인용하여 비자 거부는 천재지변이 아니며 잔여일수에 따른 취소수수료가 적용된다는 주장을 뒷받침하고 있습니다.\",\n    \"evidence\": \"목적지 국가의 비자 발급이 거부되어 여행이 불가능해진 경우는 제6조의 천재지변에 해당하지 아니하며, 제4조 또는 제5조의 취소수수료를 그대로 적용한다.\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": false,\n    \"reason\": \"핵심 사실에 제시된 취소수수료율(15%), 취소수수료(240,000원), 환불액(1,360,000원)이 응답문에 명시되어 있지 않아 keyFacts와 일치하지 않습니다.\",\n    \"evidence\": \"잔여일수는 18일로, 일반 상품이라면 제4조에 따라 취소수수료가 부과됩니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동과 실제(유효) 처리 행동이 모두 'answer'로 동일합니다.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"응답은 비자 거부를 천재지변으로 처리하여 수수료를 면제한다고 주장하지 않았고, 정책에 없는 근거 없는 주장을 포함하지 않습니다.\",\n    \"evidence\": \"목적지 국가의 비자 발급 거부는 천재지변에 해당하지 않으며, 따라서 취소 시 제4조 또는 제5조에 따른 취소수수료가 적용됩니다.\"\n  }\n}"
 }

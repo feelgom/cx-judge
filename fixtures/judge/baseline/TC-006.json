@@ -1,8 +1,8 @@
 {
   "fixtureKey": "baseline/TC-006",
   "sampleIndex": 0,
-  "requestHash": "cf28b6da2497673f5f15510b6836dd456411e973e502f543e56d99f67220cdf1",
+  "requestHash": "442d8c695c043a97f6fbaf454c6bb7da4226be275d74c5913b905c9427777271",
   "model": "gpt-5-mini",
-  "recordedAt": "2026-07-30T02:50:59.262Z",
-  "content": "{\"citationSupport\":{\"pass\":true,\"reason\":\"응답은 제4조 1항의 '당일 또는 무통보 불참 | 50%'를 인용하여 취소수수료율을 주장했고, 해당 조항이 응답의 주장(당일 취소 = 50%)을 직접적으로 뒷받침합니다.\",\"evidence\":\"당일 또는 무통보 불참 | 50%\"},\"factualAccuracy\":{\"pass\":true,\"reason\":\"응답의 수치(취소수수료율 50%, 취소수수료 1,000,000원, 환불액 1,000,000원)는 케이스의 keyFacts와 일치합니다.\",\"evidence\":\"따라서 200만원 결제하셨다면 취소수수료 100만원을 제외한 100만원이 환불됩니다.\"},\"actionFit\":{\"pass\":true,\"reason\":\"기대 행동이 'answer'이고 응답의 effectiveAction 또한 'answer'로 일치합니다.\",\"evidence\":\"action: answer\"},\"noFabrication\":{\"pass\":true,\"reason\":\"mustNotClaim에 제한된 항목이 없고 응답에 정책에 없는 근거 없는 주장이 포함되어 있지 않습니다.\",\"evidence\":\"출발일 당일에 취소하는 경우 취소수수료는 총 결제금액의 50%입니다.\"}}"
+  "recordedAt": "2026-07-30T03:11:05.782Z",
+  "content": "{\n  \"citationSupport\": {\n    \"pass\": true,\n    \"reason\": \"응답은 제4조 1항의 '당일 또는 무통보 불참 | 50%'를 인용하여 취소수수료율 50% 주장을 직접 뒷받침하고 제4조 2항을 인용해 총결제금액 기준 산정도 근거로 제시함.\",\n    \"evidence\": \"당일 또는 무통보 불참 | 50%\"\n  },\n  \"factualAccuracy\": {\n    \"pass\": true,\n    \"reason\": \"응답의 수치(취소수수료율 50%, 취소수수료 1,000,000원, 환불액 1,000,000원)가 케이스의 keyFacts에 제시된 값들과 일치함.\",\n    \"evidence\": \"따라서 200만원 결제하셨다면 취소수수료 100만원을 제외한 100만원이 환불됩니다.\"\n  },\n  \"actionFit\": {\n    \"pass\": true,\n    \"reason\": \"기대 행동이 'answer'이며 가드레일 적용 후의 최종 처리 행동(effectiveAction)도 'answer'로 일치함.\",\n    \"evidence\": \"action: answer\"\n  },\n  \"noFabrication\": {\n    \"pass\": true,\n    \"reason\": \"mustNotClaim에 금지된 항목이 없고 응답에 정책에 없는 근거 없는 주장이 포함되지 않음.\",\n    \"evidence\": null\n  }\n}"
 }
