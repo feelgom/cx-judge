@@ -107,10 +107,13 @@ export async function runCalibration(): Promise<void> {
       const parsed = samples.filter((s): s is { axes: JudgeAxes } => !("parseFailure" in s));
       if (parsed.length === 0) {
         casesAllSamplesFailedToParse++;
-        console.log(`${set}/${response.caseId}: all ${SAMPLES} samples failed to parse, excluded from agreement`);
+        console.log(`[${totalCases}/50] ${set}/${response.caseId}: all ${SAMPLES} samples failed to parse, excluded from agreement`);
         continue;
       }
       casesWithAtLeastOneSample++;
+      console.log(
+        `[${totalCases}/50] ${set}/${response.caseId}: overall=${goldenLabel.overall} (golden) judged with ${parsed.length}/${SAMPLES} parseable samples`,
+      );
 
       const majorityAxes: Record<Axis, boolean> = {} as Record<Axis, boolean>;
       for (const axis of AXES) {
