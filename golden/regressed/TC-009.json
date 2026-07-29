@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-009",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "제7조 3항(부분취소 시 제4조 개별 적용 근거)은 인용하지 않았지만, 실제 계산의 근거인 제4조 1항은 정확히 인용했다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "15%, 112,500원, 637,500원 모두 본문에 정확히 명시했다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "pass"
+}

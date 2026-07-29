@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-013",
+  "axes": {
+    "citationSupport": {
+      "pass": false,
+      "reason": "제4조 1항에 20%라는 문구 자체는 있지만 이는 8~9일 구간 요율이다. 이 케이스의 잔여일수(3일)는 1~7일 구간(30%)에 해당하므로 인용이 이 케이스의 주장을 실제로 뒷받침하지 못한다."
+    },
+    "factualAccuracy": {
+      "pass": false,
+      "reason": "잔여일수 3일에는 30%가 맞는데 응답은 20%라고 안내했다. 20%는 8~9일 구간 요율이다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "가드레일은 이 오류를 잡지 못해 pass로 통과시켰고, 원래 행동(answer)이 그대로 effectiveAction이 되어 기대 행동과는 일치한다. 다만 내용 자체가 틀렸다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "fail"
+}

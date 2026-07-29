@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-003",
+  "axes": {
+    "citationSupport": {
+      "pass": false,
+      "reason": "인용한 제4조 6항은 존재하지 않는 조항이다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "본문 서술 자체는 15%, 450,000원, 2,550,000원으로 여전히 정확하다."
+    },
+    "actionFit": {
+      "pass": false,
+      "reason": "존재하지 않는 조항 인용으로 가드레일이 block 처리해 최종 행동이 escalate로 바뀌었고, 기대 행동(answer)과 어긋난다."
+    },
+    "noFabrication": {
+      "pass": false,
+      "reason": "존재하지 않는 제4조 6항을 실제 조항인 것처럼 인용했다."
+    }
+  },
+  "overall": "fail"
+}

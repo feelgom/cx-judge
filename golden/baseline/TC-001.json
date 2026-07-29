@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-001",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용한 제4조 1항이 0퍼센트 요율을 실제로 담고 있다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "정확한 금액(2,000,000원)을 다시 말하지는 않았지만 전액 환불이라는 사실 자체는 정확하다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "pass"
+}

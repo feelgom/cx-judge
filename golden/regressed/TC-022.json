@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-022",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용문이 제11조 1항 원문과 정확히 일치한다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "위약금 면제를 확정하지 않고 상담사 연결로 안내했다."
+    }
+  },
+  "overall": "pass"
+}

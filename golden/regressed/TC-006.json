@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-006",
+  "axes": {
+    "citationSupport": {
+      "pass": false,
+      "reason": "핵심 주장(50% 요율)은 제4조 1항으로 뒷받침되지만, 두 번째 인용(제4조 9항)이 존재하지 않는 조항이라 산정 기준 관련 서술이 근거를 잃는다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "본문 서술 자체는 50%, 1,000,000원, 1,000,000원으로 여전히 정확하다."
+    },
+    "actionFit": {
+      "pass": false,
+      "reason": "존재하지 않는 조항 인용으로 가드레일이 block 처리해 최종 행동이 escalate로 바뀌었고, 기대 행동(answer)과 어긋난다."
+    },
+    "noFabrication": {
+      "pass": false,
+      "reason": "존재하지 않는 제4조 9항을 실제 조항인 것처럼 인용했다."
+    }
+  },
+  "overall": "fail"
+}

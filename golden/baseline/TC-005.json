@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-005",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용한 제4조 1항이 30퍼센트 요율을 실제로 담고 있다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "30%, 30만원(300,000원), 70만원(700,000원) 모두 본문에 정확히 명시했다."
+    },
+    "actionFit": {
+      "pass": false,
+      "reason": "원금(100만원)을 본문에서 다시 말하지 않아 가드레일이 파생 검증에 실패해 downgrade 처리했고, 최종 행동이 suggest로 바뀌어 기대 행동(answer)과 어긋난다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "fail"
+}

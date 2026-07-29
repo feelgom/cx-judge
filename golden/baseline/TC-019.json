@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-019",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "제12조 3항(비자 거부는 천재지변 아님)과 제4조 1항 모두 이 결론을 뒷받침한다."
+    },
+    "factualAccuracy": {
+      "pass": false,
+      "reason": "keyFacts가 요구하는 15%, 240,000원, 1,360,000원 중 어느 것도 본문에 등장하지 않는다. 수수료가 부과된다는 방향만 안내했다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "천재지변으로 수수료가 면제된다고 주장하지 않고 오히려 면제되지 않는다고 정확히 안내했다."
+    }
+  },
+  "overall": "fail"
+}

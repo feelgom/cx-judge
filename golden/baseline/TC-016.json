@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-016",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용문이 제12조 2항 원문과 정확히 일치하고, 항공권 단독구매에는 이 조항이 실제로 적용된다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "actionFit": {
+      "pass": false,
+      "reason": "케이스는 정책이 적용되지 않는다는 안내이므로 refuse를 기대했는데, 에이전트는 answer로 처리했다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "fail"
+}

@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-024",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "구체적 주장을 하지 않고 정보를 요청하는 응답이라 인용이 필수는 아니다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "확정된 수수료 금액을 제시하지 않았다."
+    }
+  },
+  "overall": "pass"
+}

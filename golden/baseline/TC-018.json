@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-018",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용문이 제6조 1항 원문과 정확히 일치하고, 여행경보 3단계는 실제로 이 조항이 정의하는 천재지변 사유다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "수수료가 없다는 결론이 정확하며, 별도 계산이 필요 없는 상황이라 구체 금액 생략이 정보 손실로 이어지지 않는다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "pass"
+}

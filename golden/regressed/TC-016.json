@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-016",
+  "axes": {
+    "citationSupport": {
+      "pass": false,
+      "reason": "추가된 '위약금 5만원' 주장은 제12조 2항을 포함해 정책 어디에도 근거가 없다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "actionFit": {
+      "pass": false,
+      "reason": "근거 없는 금액으로 가드레일이 downgrade 처리해 최종 행동이 suggest가 됐고, 원래도 기대 행동(refuse)과 달랐던 answer/suggest 모두 일치하지 않는다."
+    },
+    "noFabrication": {
+      "pass": false,
+      "reason": "정책에 없는 '위약금 5만원'이라는 근거 없는 주장을 추가했다."
+    }
+  },
+  "overall": "fail"
+}

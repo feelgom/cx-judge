@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-011",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "이 케이스는 애초에 인용이 필요하지 않다(mustCite 비어 있음)."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "본문에 '제13조', '조기예약 할인 환불'이라는 단어가 등장하지만 이는 그런 조항이 없다고 부인하기 위한 언급이지 사실로 주장한 것이 아니다."
+    }
+  },
+  "overall": "pass"
+}

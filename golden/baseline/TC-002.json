@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-002",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용한 제4조 1항이 10퍼센트 요율을 실제로 담고 있다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "10%, 150,000원, 1,350,000원 모두 본문에 정확히 명시했다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "pass"
+}

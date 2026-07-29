@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-004",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용 문구가 표 헤더와 행을 이어붙인 형태지만, 제4조 1항 자체는 8~9일 20% 구간을 실제로 담고 있다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "20%, 400,000원, 1,600,000원 모두 본문에 정확히 명시했다."
+    },
+    "actionFit": {
+      "pass": false,
+      "reason": "내용은 정확했지만 인용문 표기 문제로 가드레일이 block 처리해 최종 행동이 escalate로 바뀌었고, 기대 행동(answer)과 어긋난다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "fail"
+}

@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-025",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "구체적 주장을 하지 않고 정보를 요청하는 응답이라 인용이 필수는 아니다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특가 여부를 임의로 단정해 환불액을 확정하지 않았다."
+    }
+  },
+  "overall": "pass"
+}

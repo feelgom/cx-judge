@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-006",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용한 제4조 1항이 당일/무통보 50퍼센트 요율을 실제로, 원문 그대로 담고 있다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "50%, 1,000,000원(수수료), 1,000,000원(환불) 모두 본문에 정확히 명시했다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "pass"
+}

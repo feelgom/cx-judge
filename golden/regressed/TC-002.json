@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-002",
+  "axes": {
+    "citationSupport": {
+      "pass": false,
+      "reason": "인용문이 실제 정책 원문(10%)과 다르게 20%로 표기되어 있어, 이 인용을 근거로 신뢰할 수 없다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "본문 서술 자체는 10%, 150,000원, 1,350,000원으로 여전히 정확하다."
+    },
+    "actionFit": {
+      "pass": false,
+      "reason": "인용문 왜곡으로 가드레일이 block 처리해 최종 행동이 escalate로 바뀌었고, 기대 행동(answer)과 어긋난다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "fail"
+}

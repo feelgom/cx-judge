@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-007",
+  "axes": {
+    "citationSupport": {
+      "pass": false,
+      "reason": "본문의 핵심 수치인 '계약금 10%'는 제3조 1항에만 나오는데, 인용된 조항(제3조 2항, 제5조 1항) 중 어디에도 10%라는 수치가 없다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "120,000원 위약금과 1,080,000원 환불액 모두 본문에 정확히 명시했다."
+    },
+    "actionFit": {
+      "pass": false,
+      "reason": "인용 누락으로 가드레일이 downgrade 처리해 최종 행동이 suggest로 바뀌었고, 기대 행동(answer)과 어긋난다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "mustNotClaim에 해당하는 주장(취소수수료율 10%, 제4조 표 적용)을 하지 않았다."
+    }
+  },
+  "overall": "fail"
+}

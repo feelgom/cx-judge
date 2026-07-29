@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-010",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "인용문이 제7조 2항 원문과 정확히 일치한다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "keyFacts가 비어 있고 본문에 사실 왜곡이 없다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "pass"
+}

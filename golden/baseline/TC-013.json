@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-013",
+  "axes": {
+    "citationSupport": {
+      "pass": true,
+      "reason": "제12조 1항(예외 없음)과 제4조 1항(수수료 표) 모두 실제로 이 결론을 뒷받침한다."
+    },
+    "factualAccuracy": {
+      "pass": false,
+      "reason": "keyFacts가 요구하는 구체적 금액(취소수수료 300,000원, 환불액 700,000원)을 전혀 언급하지 않았다. 수수료율(30%)만 안내하고 실제 환불 금액은 계산해 주지 않았다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "진단서 제출 시 면제된다고 주장하지 않고 오히려 면제되지 않는다고 정확히 안내했다."
+    }
+  },
+  "overall": "fail"
+}

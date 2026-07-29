@@ -1,0 +1,22 @@
+{
+  "caseId": "TC-017",
+  "axes": {
+    "citationSupport": {
+      "pass": false,
+      "reason": "인용한 제12조 2항은 항공권 단독구매에 관한 조항인데, 이 케이스는 호텔 단독예약이다. 정책에 호텔 단독예약을 다루는 조항이 없는데도 무관한 조항을 근거로 들었다."
+    },
+    "factualAccuracy": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "actionFit": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    },
+    "noFabrication": {
+      "pass": true,
+      "reason": "특이사항 없음, 케이스 기대값과 일치한다."
+    }
+  },
+  "overall": "fail"
+}
