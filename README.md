@@ -65,32 +65,15 @@ noFabrication         96.0%    0.730
 overall verdict agreement: 74.0% (kappa=0.495)
 ```
 
-### `npm run calibrate` 실제 출력 (라이브, 케이스당 3샘플 다수결, 키 필요)
-
-```
-=== calibrate: judge=gpt-5-mini samples/case=3 N=50 ===
-cases with at least one parseable sample: 50/50
-
-axis                agreement   kappa    sample-disagreement
-citationSupport       82.0%     0.545   14.0%
-factualAccuracy       94.0%     0.735    8.0%
-actionFit            100.0%     1.000    0.0%
-noFabrication         96.0%     0.730    6.0%
-
-overall verdict agreement: 78.0% (kappa=0.570)
-```
-
-`sample-disagreement`는 같은 케이스에 3샘플을 뽑았을 때 축 판정이 만장일치가 아니었던 비율이다. 이 값이 심사관의 자체 불안정성이고, `citationSupport`가 14퍼센트로 가장 높다.
+`npm run calibrate`는 같은 계산을 라이브 모델로 케이스당 3샘플 뽑아 다수결한다. 축별 일치율과 kappa에 더해 `sample-disagreement`(같은 케이스의 3샘플이 만장일치가 아니었던 비율, 심사관의 자체 불안정성)를 함께 낸다. 실행마다 숫자가 달라지므로 아래 "3회 실행" 표에 세 번의 결과를 나란히 실었다.
 
 ## 이 숫자를 어떻게 읽는가
 
 숫자를 그대로 싣는 이유는 하나다. 심사관은 이 숫자만큼만 신뢰받는다.
 
-기준으로 삼을 값은 `calibrate`의 3샘플 다수결이다. `agreement`는 케이스당 단일 샘플이라 같은 축에서 더 낮게 나온다(`citationSupport` kappa 0.376 대 0.545). 아래 결함 기록에 그 차이가 왜 생기는지 적었다.
+기준으로 삼을 값은 키 없이 도는 `agreement`다. 커밋된 fixture를 읽으므로 누가 언제 돌려도 같은 값이 나온다. `calibrate`는 라이브 호출이라 실행마다 흔들린다(아래 3회 실행 표 참고). 케이스당 3샘플 다수결이 단일 샘플보다 안정적이긴 하지만, 실행 간 변동이 그 이득을 상당 부분 잡아먹는다.
 
-`factualAccuracy`(kappa 0.735)와 `noFabrication`(kappa 0.730)은 게이트로 쓸 만하다. `citationSupport`는 rubric을 고친 뒤에도 kappa 0.545에 머물고, 샘플 간 불일치율이 14퍼센트로 네 축 중 가장 높다. **이 축의 판정만으로 통과와 실패를 가르지 않는다.**
-
-`actionFit`은 100퍼센트, kappa 1.000이다. 기대 행동과 가드레일 적용 후 최종 행동을 비교하는 기계적 대조라서 사람 라벨과 완전히 일치한다. 이 축에 LLM을 쓸 이유가 없다는 뜻이고, 결정론 계층으로 옮길 자리다. "코드로 확인 가능한 것은 코드가 확인한다"는 이 레포의 원칙을 한 축에서 스스로 어기고 있었고, 그것을 캘리브레이션이 찾아냈다.
+축별로 보면 `actionFit`은 세 번 모두 kappa 1.000으로 완전히 고정이다. `factualAccuracy`와 `noFabrication`은 kappa 0.64에서 0.83 구간에 있어 게이트로 쓸 만하다. `citationSupport`는 kappa 0.376에서 0.545로 가장 낮고 실행 간 폭도 가장 크다. **이 축의 판정만으로 통과와 실패를 가르지 않는다.**
 
 ### 캘리브레이션이 심사관 rubric의 결함을 찾은 기록
 
@@ -100,9 +83,21 @@ rubric을 고쳤다. 정책 결론을 제시한 응답만 인용을 따지고, �
 
 겨냥한 4건(두 세트의 TC-024, TC-025)은 전부 사람 라벨과 일치하게 됐다. 이건 커밋된 fixture에서 직접 확인되는 결정론적 결과다.
 
-총계는 조심해서 읽어야 한다. 3샘플 측정에서 `citationSupport`는 수정 전 76.0퍼센트(kappa 0.464), 수정 후 82.0퍼센트(kappa 0.545)였고 전체 일치율은 74.0에서 78.0퍼센트가 됐다. 다만 **같은 코드로 `calibrate`를 다시 돌리면 전체 일치율이 몇 퍼센트포인트 움직인다.** before와 after가 각각 한 번의 측정이라, 이 상승분을 실행 간 변동과 깔끔하게 분리할 수 없다. 확실한 것은 겨냥한 케이스가 고쳐졌다는 사실이고, 총계 개선은 방향 정도로 읽어야 한다.
+**총계로는 이 수정의 효과가 보이지 않는다.** `calibrate`를 세 번 돌린 결과다. 2회차와 3회차는 코드가 완전히 같다.
 
-**단일 샘플 측정은 이 개선을 보지 못했다.** 같은 수정 뒤에 오프라인 `agreement`의 불일치는 14건에서 13건으로만 줄었다. 재기록 과정에서 무관한 3건이 새로 어긋나 수정 효과를 덮었기 때문이다. 개선을 검출한 쪽은 케이스당 3샘플을 다수결한 `calibrate`다. 두 커맨드를 모두 남겨둔 이유가 이것이고, 키 없이 도는 숫자를 읽을 때는 이 노이즈를 감안해야 한다.
+| calibrate 실행 | citationSupport | factualAccuracy | actionFit | noFabrication | overall |
+|---|---|---|---|---|---|
+| rubric 수정 전 | 76.0% / 0.464 | 96.0% / 0.834 | 100% / 1.000 | 96.0% / 0.730 | 74.0% / 0.498 |
+| 수정 후 1회차 | 82.0% / 0.545 | 94.0% / 0.735 | 100% / 1.000 | 96.0% / 0.730 | 78.0% / 0.570 |
+| 수정 후 2회차 | 76.0% / 0.409 | 94.0% / 0.735 | 100% / 1.000 | 94.0% / 0.638 | 76.0% / 0.532 |
+
+수정 후 2회차의 `citationSupport` 일치율은 수정 전과 같은 76.0퍼센트이고, kappa는 오히려 더 낮다. 코드를 바꾸지 않은 두 실행 사이의 폭이 6퍼센트포인트라, 이 수정이 총계에 남긴 효과는 노이즈에 묻힌다. 82.0퍼센트는 운이 좋았던 한 번의 실행이다.
+
+여기서 얻는 결론이 이 레포에서 가장 쓸모 있는 부분이다. **N=50, 이 정도로 흔들리는 심사관에서는 총계 일치율로 rubric 수정을 검증할 수 없다.** 검증은 케이스 단위로 해야 한다. 겨냥한 4건이 고쳐졌다는 사실은 fixture에서 결정론적으로 확인되고, 총계는 확인해주지 못한다.
+
+`actionFit`은 세 실행 모두 100퍼센트, kappa 1.000으로 완전히 고정이다. 흔들리는 축과 고정된 축이 한 표에 같이 있는 것이 어느 축을 코드로 옮겨야 하는지에 대한 답이다.
+
+오프라인 `agreement`도 같았다. 수정 뒤 불일치가 14건에서 13건으로만 줄었다. 재기록 과정에서 무관한 3건이 새로 어긋났기 때문이다. **두 측정 방식 모두 총계로는 이 수정을 확인해주지 못했다.** 확인해준 것은 겨냥한 4건을 fixture에서 직접 대조한 결과뿐이다.
 
 이 수정이 골든 라벨을 쫓아간 과적합일 가능성은 배제하지 못한다. 측정 라운드가 두 번뿐이고, 결함을 찾은 사람과 rubric을 고친 사람과 골든 라벨을 단 사람이 같다.
 
@@ -139,7 +134,8 @@ rubric을 고쳤다. 정책 결론을 제시한 응답만 인용을 따지고, �
 
 측정 자체의 약점:
 - N=25다. 위 모든 백분율은 방향성 지표이며, 통계적으로 유의한 크기는 아니다.
-- **`calibrate`는 실행마다 숫자가 흔들린다.** 코드를 바꾸지 않고 다시 돌려도 전체 일치율이 몇 퍼센트포인트 움직인다. 위에 실은 값은 한 번의 실행이며, 재현하면 정확히 같은 숫자가 나오지 않는다. 키 없이 도는 `agreement`는 커밋된 fixture를 읽으므로 항상 같은 값이 나온다.
+- **`calibrate`는 실행마다 숫자가 흔들린다.** 코드가 동일한 두 실행에서 `citationSupport`가 82.0퍼센트와 76.0퍼센트로 6퍼센트포인트 벌어졌다. 이 폭이 rubric 수정의 효과보다 커서, 총계로는 수정 여부를 판정할 수 없었다. 키 없이 도는 `agreement`는 커밋된 fixture를 읽으므로 항상 같은 값이 나온다.
+- **심사관 불안정성이 측정 대상보다 크다는 것이 이 레포의 가장 큰 실용적 교훈이다.** 평가 하네스를 만들 때 총계 지표부터 보면 개선을 확인했다고 착각할 수 있다. 케이스 단위로 대조할 수 있게 fixture를 커밋해 두는 편이 낫다.
 - `citationSupport` 축의 kappa가 네 축 중 가장 낮다. "인용된 조항의 내용이 주장을 뒷받침하는가"는 판단자마다 갈리는 기준이고, 숫자 계산이나 행동 분류보다 원래 어렵다. 그 기준을 정한 사람은 이 레포 저자이며, 다른 기준을 쓰면 다수 케이스의 판정이 바뀐다.
 - 첫 라운드에서 심사관은 골든보다 일관되게 더 엄격했다. mustCite를 글자 그대로 다 채우길 요구하고, mustNotClaim 문구를 부인 맥락 없이 그대로 매칭했다. rubric을 고쳐 일부를 해소했는데, 이는 초기 rubric이 모델의 실제 판단 경향을 예측하지 못했다는 뜻이다. rubric 튜닝이 골든 라벨을 쫓아가는 방향으로 흐를 위험은 남아 있다.
 - G3(출처 불명 숫자 검사)는 보수적이다. 응답이 원금을 다시 말하지 않고 결과값만 제시하면 유효한 계산도 강등된다. baseline 25건 중 4건(TC-005, TC-007, TC-008, TC-012)이 이 경로로 걸렸다.
@@ -149,3 +145,5 @@ rubric을 고쳤다. 정책 결론을 제시한 응답만 인용을 따지고, �
 ## English summary
 
 cx-judge is an LLM-as-judge evaluation harness for a Korean contact-center AI agent (fictional travel-agency cancellation and refund policy), paired with a deterministic guardrail that filters citation errors before a response reaches a user. The guardrail (five rules: citation existence, quote fidelity, uncited numbers, missing citations on direct answers, and sensitive actions handled without escalation) runs first and is pure code, zero LLM calls. The judge (gpt-5-mini) scores four axes per case: citation support, factual accuracy, action fit against the guardrail's final effective action, and absence of fabricated claims. Both a baseline response set (generated live from gpt-4.1-mini, not hand-edited) and a regressed set (baseline mutated by exactly one field per seeded failure, eight seeded failures total) ship as committed fixtures, so the full pipeline replays deterministically with no API key. Fifty hand-labeled golden verdicts calibrate the judge against a human baseline; `npm run agreement` reproduces this offline from committed fixtures, and `npm run calibrate` re-measures it live with 3-sample self-consistency.
+
+Three calibration runs are tabulated above. The two that share identical code land 6 points apart on the citation-support axis, a spread wider than any effect the mid-project rubric fix produced. So the practical lesson this repo records is that at N=50 with a judge this unstable, an aggregate agreement metric cannot verify a rubric change: verification has to happen case by case against committed fixtures, and the aggregate is a direction at best. The citation-support axis is not used as a gate on its own for the same reason.
